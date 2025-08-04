@@ -5,7 +5,7 @@ def main():
     #convert to datetime
     df['Date'] = pd.to_datetime(df['Date'])
 
-    df_clean=df.dropna(inplace=True)
+    df.dropna(inplace=True)
     #calculate active cases
     df['Active'] = df['Confirmed'] - df['Recovered'] - df['Deaths']
 
